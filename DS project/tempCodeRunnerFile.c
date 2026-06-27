@@ -1,0 +1,1 @@
+printf("Element inserted: %d\n", value);
